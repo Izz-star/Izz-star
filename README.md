@@ -87,27 +87,21 @@ CAD & 3D Design
 
 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ESTABLISHED-2026-2684FF?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/SYSTEM-OPERATIONAL-228B22?style=flat-square" />
-</p>
 
-<p align="center">
-  <i>A visual overview of my development activity, technical stack, and engineering projects.</i>
-</p>
+<!-- GITHUB ANALYTICS -->
+<div align="center">
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./assets/cards.dark.svg"
-  />
-  <img
-    src="./assets/cards.light.svg"
-    alt="Faiz's GitHub Engineering Analytics"
-    width="100%"
-  />
-</picture>
+  <h2>⌁ GITHUB ANALYTICS</h2>
+  <p><b>DEVELOPMENT ACTIVITY & CONTRIBUTION OVERVIEW</b></p>
 
-<p align="center">
-  <sub>DESIGN · BUILD · TEST · IMPROVE</sub>
-</p>
+  <img src="./assets/cards.dark.svg"
+       alt="GitHub Analytics"
+       width="100%" />
+
+  <br/>
+
+  <sub>
+    AUTOMATED DATA VISUALIZATION · UPDATED DAILY
+  </sub>
+
+</div>
