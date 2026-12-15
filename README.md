@@ -50,26 +50,33 @@ My goal is to explore how engineering and technology can create innovative solut
 
 CAD & 3D Design
 
+CAD & 3D Design
+
 <p>
   <img src="https://img.shields.io/badge/Autodesk%20Fusion-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" />
-  <img src="https://img.shields.io/badge/STL-3D%20Modeling-555555?style=for-the-badge" />
 </p>Flight Systems & UAV
 
 <p>
   <img src="https://img.shields.io/badge/ArduPilot-212121?style=for-the-badge&logo=ardupilot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mission%20Planner-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mission%20Planner-0078D4?style=for-the-badge&logoColor=white" />
 </p>Embedded Systems & IoT
 
 <p>
-  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
 </p>Programming & Computer Vision
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+</p>Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>---
+
 
 🚀 Featured Projects
 
