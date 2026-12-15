@@ -49,6 +49,7 @@ My goal is to explore how engineering and technology can create innovative solut
 🛠️ Tools & Technologies
 
 CAD & 3D Design
+<p>
   <img src="https://img.shields.io/badge/Autodesk%20Fusion-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" />
 </p>Flight Systems & UAV
 
