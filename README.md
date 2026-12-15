@@ -88,20 +88,24 @@ CAD & 3D Design
 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub%20Journey-Started%20in%202026-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>Overview
+  <img src="https://img.shields.io/badge/ESTABLISHED-2026-2684FF?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/STATUS-ACTIVELY%20BUILDING-228B22?style=flat-square" />
+</p>"01" — Performance Overview
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-</p>Contribution Activity
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_rank=false&hide=contribs&theme=tokyonight&hide_border=true&hide_title=true" width="100%" />
+</p>"02" — Technical Stack Distribution
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" />
-</p>Contribution Streak
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut&theme=tokyonight&hide_border=true&hide_title=true&langs_count=6" width="45%" />
+</p>"03" — Development Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p><p align="center">
-  <i>Every project starts with curiosity. Every contribution is a step forward.</i>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" />
+</p>---
+
+<p align="center">
+  <b>BUILDING IS A CONTINUOUS PROCESS.</b>
+  <br/>
+  <i>Learn. Design. Build. Test. Improve.</i>
 </p>
