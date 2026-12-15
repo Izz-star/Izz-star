@@ -88,22 +88,26 @@ CAD & 3D Design
 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://img.shields.io/badge/EST.-2026-2684FF?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/ENGINEERING-IN%20PROGRESS-228B22?style=flat-square" />
-</p>◈ SYSTEM OVERVIEW
+  <img src="https://img.shields.io/badge/ESTABLISHED-2026-2684FF?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/SYSTEM-OPERATIONAL-228B22?style=flat-square" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&rank_icon=github" width="100%" />
-</p>◈ TECHNOLOGY DISTRIBUTION
+  <i>A visual overview of my development activity, technical stack, and engineering projects.</i>
+</p>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./assets/cards.dark.svg"
+  />
+  <img
+    src="./assets/cards.light.svg"
+    alt="Faiz's GitHub Engineering Analytics"
+    width="100%"
+  />
+</picture>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut-vertical&theme=tokyonight&hide_border=true&hide_title=true&langs_count=5" width="48%" />
-</p>◈ CONTRIBUTION FLIGHT PATH
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true&custom_title=Development%20Activity" width="100%" />
-</p><p align="center">
-  <i>Every commit is a step forward. Every project is an experiment.</i>
-</p><p align="center">
-  <b>DESIGN — ENGINEER — EXPERIMENT — INNOVATE</b>
+  <sub>DESIGN · BUILD · TEST · IMPROVE</sub>
 </p>
