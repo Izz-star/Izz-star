@@ -32,21 +32,22 @@ My goal is to explore how engineering and technology can create innovative solut
 <table>
   <tr>
     <td width="50%">
-      ✈️ Aeronautics & UAV Engineering</h3>
+    </td>
+</h3>✈️ Aeronautics & UAV Engineering</h3>
       Exploring fixed-wing aircraft design, aerodynamics, flight control systems, and unmanned aerial vehicle development.
     </td>
     <td width="50%">
-      ⚡ Internet of Things (IoT)</h3>
+</h3>⚡ Internet of Things (IoT)</h3>
       Experimenting with microcontrollers, sensors, embedded systems, electronics, and automation.
     </td>
   </tr>
   <tr>
     <td width="50%">
-      🧩 3D Design & CAD Engineering</h3>
+</h3>🧩 3D Design & CAD Engineering</h3>
       Creating 3D models, mechanical components, CAD assemblies, and functional prototypes.
     </td>
     <td width="50%">
-      🌱 Agricultural Technology</h3>
+</h3>🌱 Agricultural Technology</h3>
       Exploring precision agriculture, remote sensing, computer vision, and technology-driven agricultural solutions.
     </td>
   </tr>
