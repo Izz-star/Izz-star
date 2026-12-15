@@ -77,42 +77,6 @@ CAD & 3D Design
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>---
 
-
-🚀 Featured Projects
-
-✈️ Fixed-Wing UAV Development
-
-Development of a non-VTOL fixed-wing aircraft for aerial land monitoring and agricultural observation.
-
-- Airframe and aerodynamic design
-- Flight control system integration
-- UAV electronics and power systems
-- Aerial imaging for agricultural applications
-
-🪽 NACA 4412 Airfoil Rib
-
-A lightweight 3D CAD wing rib design based on the NACA 4412 airfoil profile, developed using Autodesk Fusion 360.
-
-- Airfoil geometry and structural design
-- CAD modeling and 3D prototyping
-- Lightweight aircraft structure
-
-🌀 Propeller Design & Development
-
-Custom two-blade and three-blade propeller designs developed through 3D CAD modeling.
-
-- Blade geometry and pitch distribution
-- Propeller hub and structural design
-- 3D modeling and design exploration
-
-🌿 Smart Agriculture & Computer Vision
-
-Exploring embedded vision systems and image processing for agricultural land monitoring.
-
-- Raspberry Pi camera integration
-- OpenCV and image processing
-- Crop observation and visual analysis
-
 ---
 
 🔬 Current Exploration
