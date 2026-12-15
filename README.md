@@ -88,24 +88,22 @@ CAD & 3D Design
 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ESTABLISHED-2026-2684FF?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/STATUS-ACTIVELY%20BUILDING-228B22?style=flat-square" />
-</p>"01" — Performance Overview
+  <img src="https://img.shields.io/badge/EST.-2026-2684FF?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/ENGINEERING-IN%20PROGRESS-228B22?style=flat-square" />
+</p>◈ SYSTEM OVERVIEW
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_rank=false&hide=contribs&theme=tokyonight&hide_border=true&hide_title=true" width="100%" />
-</p>"02" — Technical Stack Distribution
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&rank_icon=github" width="100%" />
+</p>◈ TECHNOLOGY DISTRIBUTION
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut&theme=tokyonight&hide_border=true&hide_title=true&langs_count=6" width="45%" />
-</p>"03" — Development Activity
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut-vertical&theme=tokyonight&hide_border=true&hide_title=true&langs_count=5" width="48%" />
+</p>◈ CONTRIBUTION FLIGHT PATH
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" />
-</p>---
-
-<p align="center">
-  <b>BUILDING IS A CONTINUOUS PROCESS.</b>
-  <br/>
-  <i>Learn. Design. Build. Test. Improve.</i>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true&custom_title=Development%20Activity" width="100%" />
+</p><p align="center">
+  <i>Every commit is a step forward. Every project is an experiment.</i>
+</p><p align="center">
+  <b>DESIGN — ENGINEER — EXPERIMENT — INNOVATE</b>
 </p>
