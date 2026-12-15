@@ -1,7 +1,8 @@
 <h1 align="center"><b>Muhammad Faiz Haritsi Fadhillah</b></h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Aeronautics-Enthusiast-1E90FF?style=for-the-badge&logo=![Aeronautics](assets/aeronautics.png)&logoColor=white" />
+  <img src="https://img.shields.io/badge/Aeronautics-Enthusiast-1E90FF?style=for-the-badge&logo="assets/aeronautics.png" width="120" alt="Aeronautics">
+</p>&logoColor=white" />
   <p> 
 <p align="center"> 
   <img src="https://img.shields.io/badge/IoT-Technology-orange?style=for-the-badge&logo=arduino&logoColor=white" />
