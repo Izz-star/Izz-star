@@ -78,7 +78,6 @@ CAD & 3D Design
 </p>---
 
 ---
-
 🔬 Current Exploration
 
 - Fixed-wing UAV engineering and development.
