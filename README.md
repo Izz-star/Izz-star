@@ -101,7 +101,7 @@ CAD & 3D Design
   <br/>
 
   <sub>
-    AUTOMATED DATA VISUALIZATION · UPDATED DAILY
+    THINK · BUILD · IMPROVE
   </sub>
 
 </div>
