@@ -36,7 +36,7 @@ My goal is to explore how engineering and technology can create innovative solut
       Exploring fixed-wing aircraft design, aerodynamics, flight control systems, and unmanned aerial vehicle development.
     </td>
     <td width="50%">
-      <h3>⚡ Internet of Things (IoT)</h3>
+    <h3>⚡ Internet of Things (IoT)</h3>
       Experimenting with microcontrollers, sensors, embedded systems, electronics, and automation.
     </td>
   </tr>
