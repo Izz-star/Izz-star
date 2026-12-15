@@ -1,4 +1,4 @@
-Muhammad Faiz Haritsi Fadhillah
+<h1 align="center"><b>Muhammad Faiz Haritsi Fadhillah</b></h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Aeronautics-Enthusiast-1E90FF?style=for-the-badge&logo=airbus&logoColor=white" />
