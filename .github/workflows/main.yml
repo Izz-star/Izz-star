@@ -1,0 +1,28 @@
+
+name: Generate Engineering Analytics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate Profile Cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          cards: overview,languages,contributions,portfolio
+          output-dir: assets
+          themes: light,dark
+          layout: combined
+          palette: blue
+          commit: true
