@@ -3,10 +3,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Aeronautics-Enthusiast-1E90FF?style=for-the-badge&logo=airbus&logoColor=white" />
   <p>
+    
   <img src="https://img.shields.io/badge/IoT-Technology-orange?style=for-the-badge&logo=arduino&logoColor=white" />
   <p>
+    
   <img src="https://img.shields.io/badge/3D-Designer-8A2BE2?style=for-the-badge&logo=autodesk&logoColor=white" />
   <p>
+    
   <img src="https://img.shields.io/badge/Agricultural-Technology-228B22?style=for-the-badge&logo=leaflet&logoColor=white" />
 </p><p align="center">
   <i>Exploring the intersection of aerospace engineering, intelligent systems, digital fabrication, and agricultural innovation.</i>
