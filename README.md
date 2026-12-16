@@ -90,12 +90,9 @@ My goal is to explore how engineering and technology can create innovative solut
 - IoT-based monitoring and embedded electronics.
 - Computer vision for agricultural applications.
 - 3D CAD modeling and digital fabrication.
-
-
 ---
 <!-- GITHUB ANALYTICS -->
 <div align="center">
-
   <h2>⌁ GITHUB ANALYTICS</h2>
   <p><b>DEVELOPMENT ACTIVITY & CONTRIBUTION OVERVIEW</b></p>
 
