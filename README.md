@@ -106,32 +106,6 @@ My goal is to explore how engineering and technology can create innovative solut
        alt="GitHub Analytics"
        width="100%" />
 
-<!-- GITHUB ACTIVITY PARKOUR -->
-
-<div align="center">
-
-  <h2>⌁ ACTIVITY PARKOUR</h2>
-
-  <p>
-    <b>MY DEVELOPMENT JOURNEY IN MOTION</b>
-  </p>
-
-  <img
-    src="./assets/activity-parkour.gif"
-    alt="GitHub Activity Parkour"
-    width="100%"
-  />
-
-  <p>
-    <sub>
-      EVERY ACTIVE DAY. EVERY NEW STEP.
-      <br/>
-      AUTOMATICALLY GENERATED FROM GITHUB CONTRIBUTIONS.
-    </sub>
-  </p>
-
-</div>
-
   <br/>
 
   <sub>
