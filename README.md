@@ -92,10 +92,6 @@ My goal is to explore how engineering and technology can create innovative solut
 - 3D CAD modeling and digital fabrication.
 
 ---
-
-
-
-
 <!-- GITHUB ANALYTICS -->
 <div align="center">
 
