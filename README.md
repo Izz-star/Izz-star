@@ -106,7 +106,6 @@ My goal is to explore how engineering and technology can create innovative solut
        alt="GitHub Analytics"
        width="100%" />
 
-  <br/>
 
   <sub>
     THINK · BUILD · IMPROVE
