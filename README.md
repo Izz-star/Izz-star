@@ -91,6 +91,7 @@ My goal is to explore how engineering and technology can create innovative solut
 - Computer vision for agricultural applications.
 - 3D CAD modeling and digital fabrication.
 
+
 ---
 <!-- GITHUB ANALYTICS -->
 <div align="center">
