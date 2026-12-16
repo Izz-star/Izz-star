@@ -93,7 +93,6 @@ My goal is to explore how engineering and technology can create innovative solut
 
 ---
 
-📊 GitHub Analytics
 
 
 <!-- GITHUB ANALYTICS -->
