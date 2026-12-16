@@ -94,6 +94,7 @@ My goal is to explore how engineering and technology can create innovative solut
 <!-- GITHUB ANALYTICS -->
 <div align="center">
   <h2>⌁ GITHUB ANALYTICS</h2>
+  <p>
   <p><b>DEVELOPMENT ACTIVITY & CONTRIBUTION OVERVIEW</b></p>
 
   <img src="./assets/cards.dark.svg"
